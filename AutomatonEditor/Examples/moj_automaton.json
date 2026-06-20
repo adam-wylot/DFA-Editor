@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "description": "Automaton exported by AutomatonEditor",
+    "alphabet": [
+      "a",
+      "b",
+      "c"
+    ],
+    "created": "2026-05-22T13:23:46.2410543Z"
+  },
+  "states": [
+    {
+      "id": 0,
+      "name": "q0",
+      "isStart": true,
+      "isAccepting": true,
+      "position": {
+        "x": 298.99999999999994,
+        "y": 114.33333333333329
+      },
+      "appearance": {
+        "radius": 31.675496688741717,
+        "fillColor": "#000000",
+        "strokeColor": "Black",
+        "strokeThickness": 2
+      }
+    },
+    {
+      "id": 1,
+      "name": "q1",
+      "isStart": false,
+      "isAccepting": false,
+      "position": {
+        "x": 296.33333333333337,
+        "y": 270.3333333333333
+      },
+      "appearance": {
+        "radius": 15,
+        "fillColor": "#000000",
+        "strokeColor": "Black",
+        "strokeThickness": 2
+      }
+    },
+    {
+      "id": 2,
+      "name": "q2",
+      "isStart": false,
+      "isAccepting": false,
+      "position": {
+        "x": 352.99999999999994,
+        "y": 270.3333333333333
+      },
+      "appearance": {
+        "radius": 25,
+        "fillColor": "#000000",
+        "strokeColor": "Black",
+        "strokeThickness": 2
+      }
+    },
+    {
+      "id": 3,
+      "name": "q3",
+      "isStart": false,
+      "isAccepting": false,
+      "position": {
+        "x": 235.6666666666666,
+        "y": 271.00000000000006
+      },
+      "appearance": {
+        "radius": 25,
+        "fillColor": "#000000",
+        "strokeColor": "Black",
+        "strokeThickness": 2
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "fromStateId": 0,
+      "toStateId": 1,
+      "symbol": "a"
+    },
+    {
+      "fromStateId": 1,
+      "toStateId": 0,
+      "symbol": "b"
+    },
+    {
+      "fromStateId": 1,
+      "toStateId": 2,
+      "symbol": "a"
+    },
+    {
+      "fromStateId": 2,
+      "toStateId": 1,
+      "symbol": "b"
+    },
+    {
+      "fromStateId": 1,
+      "toStateId": 3,
+      "symbol": "c"
+    },
+    {
+      "fromStateId": 3,
+      "toStateId": 1,
+      "symbol": "a"
+    }
+  ]
+}
