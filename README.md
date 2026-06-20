@@ -135,9 +135,3 @@ This project showcases practical experience with:
 - **Algorithm implementation** — DFA simulation, determinism checks, transition matching
 - **File I/O and serialization** — JSON schema design, validation, error handling
 - **Custom graphics** — dynamic path geometry for transitions and self-loops
-
----
-
-## License
-
-This project was created for educational purposes. Feel free to explore the code and use it as a reference.
